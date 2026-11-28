@@ -2725,5 +2725,40 @@
    }
   ],
   "home": "FC Zürich"
+ },
+ "1844977": {
+  "away": "FC Zürich",
+  "dt": "2026-11-28T18:00:00",
+  "goals": [
+   {
+    "min": "8'",
+    "name": "Nicolas Hasler",
+    "player": 58612,
+    "team": "FC Vaduz",
+    "type": "goal"
+   },
+   {
+    "min": "21'",
+    "name": "Sebastian Walker",
+    "player": 1139368,
+    "team": "FC Zürich",
+    "type": "goal"
+   },
+   {
+    "min": "42'",
+    "name": "Dominik Schwizer",
+    "player": 133516,
+    "team": "FC Vaduz",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "81'",
+    "name": "Damienus Reverson",
+    "player": 1129566,
+    "team": "FC Zürich",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Vaduz"
  }
 }
