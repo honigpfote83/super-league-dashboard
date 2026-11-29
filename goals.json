@@ -2726,6 +2726,40 @@
   ],
   "home": "FC Zürich"
  },
+ "1844972": {
+  "away": "FC Basel 1893",
+  "dt": "2026-11-28T18:00:00",
+  "goals": [
+   {
+    "min": "64'",
+    "name": "Xherdan Shaqiri",
+    "player": 56193,
+    "team": "FC Basel 1893",
+    "type": "goal"
+   },
+   {
+    "min": "71'",
+    "name": "Samuel Krasniqi",
+    "player": 1103555,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   },
+   {
+    "min": "90'+3",
+    "name": "Nikolas Muci",
+    "player": 1090731,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   }
+  ],
+  "home": "Grasshopper Club Zürich"
+ },
+ "1844974": {
+  "away": "FC Lausanne-Sport",
+  "dt": "2026-11-28T20:30:00",
+  "goals": [],
+  "home": "Servette FC"
+ },
  "1844977": {
   "away": "FC Zürich",
   "dt": "2026-11-28T18:00:00",
