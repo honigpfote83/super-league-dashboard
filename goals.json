@@ -2754,11 +2754,81 @@
   ],
   "home": "Grasshopper Club Zürich"
  },
+ "1844973": {
+  "away": "FC Lugano",
+  "dt": "2026-11-29T14:00:00",
+  "goals": [
+   {
+    "min": "26'",
+    "name": "Yanis Cimignani",
+    "player": 1088381,
+    "team": "FC Lugano",
+    "type": "goal"
+   },
+   {
+    "min": "40'",
+    "name": "Matteo Di Giusto",
+    "player": 1072025,
+    "team": "FC Luzern",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "42'",
+    "name": "Daniel Dos Santos",
+    "player": 1089012,
+    "team": "FC Lugano",
+    "type": "goal"
+   },
+   {
+    "min": "84'",
+    "name": "Matteo Di Giusto",
+    "player": 1072025,
+    "team": "FC Luzern",
+    "type": "penaltyGoal"
+   }
+  ],
+  "home": "FC Luzern"
+ },
  "1844974": {
   "away": "FC Lausanne-Sport",
   "dt": "2026-11-28T20:30:00",
   "goals": [],
   "home": "Servette FC"
+ },
+ "1844975": {
+  "away": "BSC Young Boys",
+  "dt": "2026-11-29T16:30:00",
+  "goals": [
+   {
+    "min": "45'",
+    "name": "Samuel Essende",
+    "player": 1101713,
+    "team": "BSC Young Boys",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Sion"
+ },
+ "1844976": {
+  "away": "FC St.Gallen 1879",
+  "dt": "2026-11-29T16:30:00",
+  "goals": [
+   {
+    "min": "86'",
+    "name": "Nico Maier",
+    "player": 1086110,
+    "team": "FC Thun",
+    "type": "goal"
+   },
+   {
+    "min": "90'+5",
+    "name": "Riccardo Braschi",
+    "player": 1135932,
+    "team": "FC Thun",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Thun"
  },
  "1844977": {
   "away": "FC Zürich",
