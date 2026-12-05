@@ -2864,5 +2864,89 @@
    }
   ],
   "home": "FC Vaduz"
+ },
+ "1844981": {
+  "away": "FC Luzern",
+  "dt": "2026-12-05T18:00:00",
+  "goals": [
+   {
+    "min": "22'",
+    "name": "Brighton Labeau",
+    "player": 1094668,
+    "team": "FC Thun",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "29'",
+    "name": "Matteo Di Giusto",
+    "player": 1072025,
+    "team": "FC Luzern",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "40'",
+    "name": "Brighton Labeau",
+    "player": 1094668,
+    "team": "FC Thun",
+    "type": "goal"
+   },
+   {
+    "min": "68'",
+    "name": "Lars Villiger",
+    "player": 1110491,
+    "team": "FC Luzern",
+    "type": "goal"
+   },
+   {
+    "min": "77'",
+    "name": "Bung Meng Freimann",
+    "player": 1123980,
+    "team": "FC Luzern",
+    "type": "goal"
+   },
+   {
+    "min": "84'",
+    "name": "Furkan Dursun",
+    "player": 1124513,
+    "team": "FC Thun",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Thun"
+ },
+ "1844982": {
+  "away": "BSC Young Boys",
+  "dt": "2026-12-05T18:00:00",
+  "goals": [
+   {
+    "min": "26'",
+    "name": "Edimilson Fernandes",
+    "player": 76814,
+    "team": "BSC Young Boys",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Vaduz"
+ },
+ "1844983": {
+  "away": "FC Lugano",
+  "dt": "2026-12-05T20:30:00",
+  "goals": [
+   {
+    "min": "39'",
+    "name": "Kelechi Ihendu",
+    "player": 1134738,
+    "team": "FC Zürich",
+    "type": "goal"
+   },
+   {
+    "min": "76'",
+    "name": "Renato Steffen",
+    "player": 61203,
+    "team": "FC Lugano",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Zürich"
  }
 }
