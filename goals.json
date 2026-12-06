@@ -2886,6 +2886,76 @@
   ],
   "home": "FC Basel 1893"
  },
+ "1844979": {
+  "away": "FC Sion",
+  "dt": "2026-12-06T16:30:00",
+  "goals": [
+   {
+    "min": "43'",
+    "name": "Seydou Traoré",
+    "player": 1112781,
+    "team": "FC Lausanne-Sport",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "48'",
+    "name": "Rilind Nivokazi",
+    "player": 1096789,
+    "team": "FC Sion",
+    "type": "goal"
+   },
+   {
+    "min": "84'",
+    "name": "Rilind Nivokazi",
+    "player": 1096789,
+    "team": "FC Sion",
+    "type": "goal"
+   },
+   {
+    "min": "87'",
+    "name": "Ibrahim Bah Mendes",
+    "player": 1137309,
+    "team": "FC Lausanne-Sport",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Lausanne-Sport"
+ },
+ "1844980": {
+  "away": "Grasshopper Club Zürich",
+  "dt": "2026-12-06T16:30:00",
+  "goals": [
+   {
+    "min": "19'",
+    "name": "Jozo Stanic",
+    "player": 1034643,
+    "team": "FC St.Gallen 1879",
+    "type": "goal"
+   },
+   {
+    "min": "38'",
+    "name": "Andrin Hunziker",
+    "player": 1089356,
+    "team": "FC St.Gallen 1879",
+    "type": "goal"
+   },
+   {
+    "min": "45'+1",
+    "name": "Andrin Hunziker",
+    "player": 1089356,
+    "team": "FC St.Gallen 1879",
+    "type": "goal"
+   },
+   {
+    "min": "76'",
+    "name": "Samuel Krasniqi",
+    "player": 1103555,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   }
+  ],
+  "home": "FC St.Gallen 1879"
+ },
  "1844981": {
   "away": "FC Luzern",
   "dt": "2026-12-05T18:00:00",
