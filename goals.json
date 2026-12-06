@@ -2865,6 +2865,27 @@
   ],
   "home": "FC Vaduz"
  },
+ "1844978": {
+  "away": "Servette FC",
+  "dt": "2026-12-06T14:00:00",
+  "goals": [
+   {
+    "min": "75'",
+    "name": "Marco Burch",
+    "player": 1078879,
+    "team": "Servette FC",
+    "type": "goal"
+   },
+   {
+    "min": "90'+6",
+    "name": "Zan Celar",
+    "player": 134322,
+    "team": "FC Basel 1893",
+    "type": "penaltyGoal"
+   }
+  ],
+  "home": "FC Basel 1893"
+ },
  "1844981": {
   "away": "FC Luzern",
   "dt": "2026-12-05T18:00:00",
