@@ -3040,6 +3040,55 @@
   ],
   "home": "FC Zürich"
  },
+ "1844985": {
+  "away": "Servette FC",
+  "dt": "2026-12-13T14:00:00",
+  "goals": [
+   {
+    "min": "8'",
+    "name": "Matteo Di Giusto",
+    "player": 1072025,
+    "team": "FC Luzern",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "47'",
+    "name": "Ruben Dantas",
+    "player": 1111040,
+    "team": "FC Luzern",
+    "type": "goal"
+   },
+   {
+    "min": "49'",
+    "name": "Lars Villiger",
+    "player": 1110491,
+    "team": "FC Luzern",
+    "type": "goal"
+   },
+   {
+    "min": "71'",
+    "name": "Lars Villiger",
+    "player": 1110491,
+    "team": "FC Luzern",
+    "type": "goal"
+   },
+   {
+    "min": "84'",
+    "name": "Mathis Lambourde",
+    "player": 1114884,
+    "team": "Servette FC",
+    "type": "goal"
+   },
+   {
+    "min": "88'",
+    "name": "Datro Fofana",
+    "player": 1144783,
+    "team": "Servette FC",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Luzern"
+ },
  "1844987": {
   "away": "FC Vaduz",
   "dt": "2026-12-12T18:00:00",
