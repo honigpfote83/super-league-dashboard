@@ -3039,5 +3039,110 @@
    }
   ],
   "home": "FC Zürich"
+ },
+ "1844987": {
+  "away": "FC Vaduz",
+  "dt": "2026-12-12T18:00:00",
+  "goals": [
+   {
+    "min": "37'",
+    "name": "Aliou Baldé",
+    "player": 1109461,
+    "team": "FC St.Gallen 1879",
+    "type": "goal"
+   },
+   {
+    "min": "49'",
+    "name": "Lutfi Dalipi",
+    "player": 1131859,
+    "team": "FC Vaduz",
+    "type": "goal"
+   },
+   {
+    "min": "75'",
+    "name": "Lutfi Dalipi",
+    "player": 1131859,
+    "team": "FC Vaduz",
+    "type": "goal"
+   }
+  ],
+  "home": "FC St.Gallen 1879"
+ },
+ "1844988": {
+  "away": "FC Lausanne-Sport",
+  "dt": "2026-12-12T20:30:00",
+  "goals": [
+   {
+    "min": "44'",
+    "name": "Samuel Essende",
+    "player": 1101713,
+    "team": "BSC Young Boys",
+    "type": "goal"
+   },
+   {
+    "min": "50'",
+    "name": "Samuel Essende",
+    "player": 1101713,
+    "team": "BSC Young Boys",
+    "type": "goal"
+   },
+   {
+    "min": "57'",
+    "name": "Moritz Jenz",
+    "player": 1084971,
+    "team": "BSC Young Boys",
+    "type": "goal"
+   },
+   {
+    "min": "59'",
+    "name": "Samuel Essende",
+    "player": 1101713,
+    "team": "BSC Young Boys",
+    "type": "goal"
+   },
+   {
+    "min": "77'",
+    "name": "Sékou Koné",
+    "player": 1130361,
+    "team": "FC Lausanne-Sport",
+    "type": "goal"
+   }
+  ],
+  "home": "BSC Young Boys"
+ },
+ "1844989": {
+  "away": "Grasshopper Club Zürich",
+  "dt": "2026-12-12T18:00:00",
+  "goals": [
+   {
+    "min": "27'",
+    "name": "Tim Meyer",
+    "player": 1112833,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   },
+   {
+    "min": "33'",
+    "name": "Philippe Kény",
+    "player": 1106082,
+    "team": "FC Zürich",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "49'",
+    "name": "Samuel Krasniqi",
+    "player": 1103555,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   },
+   {
+    "min": "83'",
+    "name": "Umeh Emmanuel",
+    "player": 1123201,
+    "team": "FC Zürich",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Zürich"
  }
 }
