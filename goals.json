@@ -3040,6 +3040,34 @@
   ],
   "home": "FC Zürich"
  },
+ "1844984": {
+  "away": "FC Thun",
+  "dt": "2026-12-13T16:30:00",
+  "goals": [
+   {
+    "min": "52'",
+    "name": "Renato Steffen",
+    "player": 61203,
+    "team": "FC Lugano",
+    "type": "goal"
+   },
+   {
+    "min": "56'",
+    "name": "Nico Maier",
+    "player": 1086110,
+    "team": "FC Thun",
+    "type": "goal"
+   },
+   {
+    "min": "60'",
+    "name": "Antonios Papadopoulos",
+    "player": 1064386,
+    "team": "FC Lugano",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Lugano"
+ },
  "1844985": {
   "away": "Servette FC",
   "dt": "2026-12-13T14:00:00",
@@ -3088,6 +3116,48 @@
    }
   ],
   "home": "FC Luzern"
+ },
+ "1844986": {
+  "away": "FC Basel 1893",
+  "dt": "2026-12-13T16:30:00",
+  "goals": [
+   {
+    "min": "9'",
+    "name": "Baltazar Baltazar",
+    "player": 1037165,
+    "team": "FC Sion",
+    "type": "goal"
+   },
+   {
+    "min": "32'",
+    "name": "Becir Omeragic",
+    "player": 1044656,
+    "team": "FC Basel 1893",
+    "type": "goal"
+   },
+   {
+    "min": "41'",
+    "name": "Rilind Nivokazi",
+    "player": 1096789,
+    "team": "FC Sion",
+    "type": "goal"
+   },
+   {
+    "min": "90'",
+    "name": "Philip Otele",
+    "player": 1064880,
+    "team": "FC Basel 1893",
+    "type": "goal"
+   },
+   {
+    "min": "90'+1",
+    "name": "Winsley Boteli",
+    "player": 1133498,
+    "team": "FC Sion",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Sion"
  },
  "1844987": {
   "away": "FC Vaduz",
