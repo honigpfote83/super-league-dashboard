@@ -3264,6 +3264,20 @@
   ],
   "home": "FC Zürich"
  },
+ "1844990": {
+  "away": "FC Zürich",
+  "dt": "2026-12-19T20:30:00",
+  "goals": [
+   {
+    "min": "2'",
+    "name": "Zan Celar",
+    "player": 134322,
+    "team": "FC Basel 1893",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Basel 1893"
+ },
  "1844991": {
   "away": "FC Luzern",
   "dt": "2026-12-19T18:00:00",
