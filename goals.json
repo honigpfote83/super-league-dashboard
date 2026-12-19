@@ -3263,5 +3263,82 @@
    }
   ],
   "home": "FC Zürich"
+ },
+ "1844991": {
+  "away": "FC Luzern",
+  "dt": "2026-12-19T18:00:00",
+  "goals": [
+   {
+    "min": "18'",
+    "name": "Nikolas Muci",
+    "player": 1090731,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   },
+   {
+    "min": "36'",
+    "name": "Pius Dorn",
+    "player": 1068203,
+    "team": "FC Luzern",
+    "type": "goal"
+   },
+   {
+    "min": "37'",
+    "name": "Pius Dorn",
+    "player": 1068203,
+    "team": "FC Luzern",
+    "type": "goal"
+   },
+   {
+    "min": "78'",
+    "name": "Bujar Pllana",
+    "player": 1140944,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   },
+   {
+    "min": "84'",
+    "name": "Bujar Pllana",
+    "player": 1140944,
+    "team": "Grasshopper Club Zürich",
+    "type": "goal"
+   }
+  ],
+  "home": "Grasshopper Club Zürich"
+ },
+ "1844992": {
+  "away": "FC St.Gallen 1879",
+  "dt": "2026-12-19T18:00:00",
+  "goals": [
+   {
+    "min": "31'",
+    "name": "Lukas Görtler",
+    "player": 79060,
+    "team": "FC St.Gallen 1879",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "44'",
+    "name": "Ètienne Youté",
+    "player": 1144871,
+    "team": "FC Lausanne-Sport",
+    "type": "goal"
+   },
+   {
+    "min": "57'",
+    "name": "Levy Néné",
+    "player": 1144731,
+    "team": "FC Lausanne-Sport",
+    "type": "goal"
+   },
+   {
+    "min": "62'",
+    "name": "Lukas Daschner",
+    "player": 131713,
+    "team": "FC St.Gallen 1879",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Lausanne-Sport"
  }
 }
