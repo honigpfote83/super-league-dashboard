@@ -3354,5 +3354,82 @@
    }
   ],
   "home": "FC Lausanne-Sport"
+ },
+ "1844993": {
+  "away": "BSC Young Boys",
+  "dt": "2026-12-20T16:30:00",
+  "goals": [
+   {
+    "min": "38'",
+    "name": "Samuel Essende",
+    "player": 1101713,
+    "team": "BSC Young Boys",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "47'",
+    "name": "Steve Rouiller",
+    "player": 75073,
+    "team": "Servette FC",
+    "type": "goal"
+   },
+   {
+    "min": "65'",
+    "name": "Samuel Essende",
+    "player": 1101713,
+    "team": "BSC Young Boys",
+    "type": "penaltyGoal"
+   }
+  ],
+  "home": "Servette FC"
+ },
+ "1844994": {
+  "away": "FC Sion",
+  "dt": "2026-12-20T16:30:00",
+  "goals": [
+   {
+    "min": "65'",
+    "name": "Donat Rrudhani",
+    "player": 1072028,
+    "team": "FC Sion",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Thun"
+ },
+ "1844995": {
+  "away": "FC Lugano",
+  "dt": "2026-12-20T14:00:00",
+  "goals": [
+   {
+    "min": "25'",
+    "name": "Nicolas Hasler",
+    "player": 58612,
+    "team": "FC Vaduz",
+    "type": "penaltyGoal"
+   },
+   {
+    "min": "67'",
+    "name": "Milos Cocic",
+    "player": 1085269,
+    "team": "FC Vaduz",
+    "type": "goal"
+   },
+   {
+    "min": "82'",
+    "name": "Uran Bislimi",
+    "player": 1068198,
+    "team": "FC Lugano",
+    "type": "goal"
+   },
+   {
+    "min": "86'",
+    "name": "Beckham Castro",
+    "player": 1141955,
+    "team": "FC Lugano",
+    "type": "goal"
+   }
+  ],
+  "home": "FC Vaduz"
  }
 }
